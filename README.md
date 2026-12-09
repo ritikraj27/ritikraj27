@@ -9,7 +9,7 @@
 <br/><br/>
 
 <!-- ✅ CODING GIF — GitHub CDN, always loads -->
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="280"/>
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="420"/>
 
 <br/><br/>
 
@@ -30,9 +30,9 @@
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
-## 🌍 Summary
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Asia-Australia.png" width="32" alt=""/> Summary
 
 I'm **Ritik Raj** — an M.Tech student at **IIT Kharagpur** (CGPA 8.50) working at the intersection of Agentic AI, Machine Learning, and Operations Research. My approach: **language models propose, rigorous tools decide** — solvers and simulation test whether an answer actually holds up.
 
@@ -42,9 +42,13 @@ I've worked as a **Software Engineering Intern** building AI agents for [Noor.ai
 
 If you're building something ambitious in AI, ML, or intelligent systems — and you need someone who ships, **let's talk.**
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
-## ⚡ About Me
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=700&color=00B4D8&center=true&vCenter=true&width=900&lines=Building+an+evidence-grounded+RAG+thesis;Next%3A+agentic+AI+for+optimization;Open+to+opportunities" alt="What I am working on"/>
+</div>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="32" alt=""/> About Me
 
 <br/>
 
@@ -67,55 +71,108 @@ If you're building something ambitious in AI, ML, or intelligent systems — and
 
 <br/>
 
-<!-- LABELED SKILL BADGES — icon + name, always renders, clean alignment -->
-<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" alt=""/> Tech Stack
+
+<table>
+<tr>
+<td width="22%"><b>Languages</b></td>
+<td>
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge&logo=mathworks&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Machine Learning</b></td>
+<td>
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=python&logoColor=white)
 
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0F9D58?style=for-the-badge&logo=google&logoColor=white)
-![YOLO v8](https://img.shields.io/badge/YOLO%20v8-00FFFF?style=for-the-badge&logo=python&logoColor=black)
+</td>
+</tr>
+<tr>
+<td width="22%"><b>LLMs and RAG</b></td>
+<td>
+
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-333333?style=for-the-badge&logo=ollama&logoColor=white)
-
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20Pipelines-0077b6?style=for-the-badge&logo=databricks&logoColor=white)
 ![LoRA](https://img.shields.io/badge/LoRA%20%2F%20QLoRA-ff6b35?style=for-the-badge&logo=pytorch&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Computer Vision</b></td>
+<td>
+
+![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0F9D58?style=for-the-badge&logo=google&logoColor=white)
+![YOLO v8](https://img.shields.io/badge/YOLO%20v8-00FFFF?style=for-the-badge&logo=python&logoColor=black)
+
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Backend and Apps</b></td>
+<td>
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-2B2E3B?style=for-the-badge&logo=electron&logoColor=9FEAF9)
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405e?style=for-the-badge&logo=sqlite&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Databases</b></td>
+<td>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405e?style=for-the-badge&logo=sqlite&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Data and Viz</b></td>
+<td>
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
-![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge&logo=mathworks&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=postgresql&logoColor=white)
-![Lean Six Sigma](https://img.shields.io/badge/Lean%20Six%20Sigma-1a7a4a?style=for-the-badge&logo=academia&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="22%"><b>Operations</b></td>
+<td>
+
 ![IBM CPLEX](https://img.shields.io/badge/IBM%20CPLEX-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
+![Lean Six Sigma](https://img.shields.io/badge/Lean%20Six%20Sigma-1a7a4a?style=for-the-badge&logo=academia&logoColor=white)
+<img width="2000" height="1" alt=""/>
 
-</div>
+</td>
+</tr>
+</table>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
-## 💼 Work Experience
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="32" alt=""/> Work Experience
 
 <br/>
 
@@ -125,23 +182,60 @@ If you're building something ambitious in AI, ML, or intelligent systems — and
 - AI agents across **7 categories** for content, SEO, AI-search visibility, ads and outreach, with human approval before publishing
 - Weekly tracking of brand visibility in ChatGPT, Gemini and Perplexity answers
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
-## 🏅 Positions of Responsibility
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sports%20Medal.png" width="32" alt=""/> Positions of Responsibility
 
 <br/>
 
-🤝 &nbsp; **Postgraduate Departmental Representative &nbsp;|&nbsp; Industrial and Systems Engineering, IIT Kharagpur** &nbsp; `Jul 2026 – present`
-&nbsp; Representing **40+** postgraduate students
+<table>
+<tr>
+<td align="center" width="8%">🤝</td>
+<td width="52%"><b>Postgraduate Departmental Representative</b><br/>Industrial and Systems Engineering, IIT Kharagpur</td>
+<td width="18%">Jul 2026 – present</td>
+<td width="22%">Represent <b>40+</b> postgraduate students</td>
+</tr>
+<tr>
+<td align="center" width="8%">🔭</td>
+<td width="52%"><b>Secretary of Technology</b><br/>Pt. Madan Mohan Malaviya Hall, IIT Kharagpur</td>
+<td width="18%">Jul 2025 – Jul 2026</td>
+<td width="22%">Led a team of <b>15–20</b> members</td>
+</tr>
+<tr>
+<td align="center" width="8%">🎪</td>
+<td width="52%"><b>Volunteer</b><br/>Spring Fest, IIT Kharagpur</td>
+<td width="18%">2025</td>
+<td width="22%"><img width="2000" height="1" alt=""/></td>
+</tr>
+</table>
 
-🔭 &nbsp; **Secretary of Technology &nbsp;|&nbsp; Pt. Madan Mohan Malaviya Hall, IIT Kharagpur** &nbsp; `Jul 2025 – Jul 2026`
-&nbsp; Led a team of **15–20** members
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
-🎪 &nbsp; **Volunteer &nbsp;|&nbsp; Spring Fest 2025, IIT Kharagpur**
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="32" alt=""/> Achievements
 
----
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><h3>95.9</h3><b>GATE 2025 percentile</b><br/>Top 4.1% nationally</td>
+<td width="25%" align="center" valign="top"><h3>×2</h3><b>INSPIRE Award</b><br/>Govt. of India</td>
+<td width="25%" align="center" valign="top"><h3>🥉</h3><b>Bronze Medallist</b><br/>B.Tech Mechanical</td>
+<td width="25%" align="center" valign="top"><h3>2026</h3><b>Tech General Championship</b><br/>OpenSoft · Data Analytics</td>
+</tr>
+</table>
 
-## 🚀 Featured Projects
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="32" alt=""/> Certifications
+
+- Semiconductor Supply Chain Design — IIT Kharagpur
+- Industrial Training in AI and ML with Python — InternsElite (2026)
+- Generative AI Masterclass — LetsUpgrade and ITM Skills University (2026)
+- Generative AI Mastermind — OUTSKILL (2025)
+- Advanced CNC Machining — Bihar Skill Development Mission
+- Workshop on Robotics and Automation — New Government Polytechnic, Patna
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" alt=""/> Featured Projects
 
 <div align="center">
 <table>
@@ -443,20 +537,24 @@ My **research, projects, reading list and CV** in one place.
 </table>
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
-## 📊 GitHub Analytics
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" alt=""/> GitHub Analytics
 
 <div align="center">
 
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ritikraj27&theme=tokyonight" alt="Contribution summary"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ritikraj27&theme=tokyonight" alt="GitHub stats"/> <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ritikraj27&theme=tokyonight" alt="Top languages"/>
+
 <!-- ✅ streak-stats — CONFIRMED WORKING -->
-<img src="https://streak-stats.demolab.com?user=ritikraj27&theme=tokyonight&hide_border=true" height="180"/>
+<img src="https://streak-stats.demolab.com?user=ritikraj27&theme=tokyonight&hide_border=true" width="100%" alt="GitHub streak"/>
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
-## 🌐 Let's Connect
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="32" alt=""/> Let's Connect
 
 <div align="center">
 
