@@ -33,6 +33,8 @@
 
 ## 🌍 Summary
 
+<div align="justify">
+
 I'm **Ritik Raj**, an M.Tech student in Industrial Engineering and Management at **IIT Kharagpur**. I work on **agentic AI and operations research**, mostly for decisions in manufacturing and supply chains. I like to let language models propose an answer and then have solvers and simulation check whether it actually works.
 
 My thesis is a **retrieval-augmented generation system for industrial decision support**. It answers questions from industrial documents, cites its evidence, and refuses when the evidence is thin. On a 176-query test set, that refusal step cut answers to unanswerable questions from **53.5% to 41.7%**, and it still answered 30 of the 32 answerable ones. Next, I plan to build agents that can take a scheduling problem written in plain language, turn it into a mathematical model, solve it and fix their own mistakes.
@@ -45,13 +47,19 @@ Outside research, I represent more than 40 postgraduate students in my departmen
 
 If you're working on AI for real operational problems, or you have a research or engineering role where that would help, **let's talk.**
 
+</div>
+
 ---
 
 ## ⚡ About Me
 
+<div align="justify">
+
 I started with an ITI welder trade and a diploma in mechanical engineering, took a B.Tech in the same field, and am now doing my M.Tech at **IIT Kharagpur**. That path from the shop floor to AI is why I care about systems that hold up in real industrial settings.
 
 My interest is where **operations research meets agentic AI**: production scheduling, supply chains and other operational decisions. The question driving my work is *what does it take to trust an agent's decision enough to act on it?* I want fair baselines, honest statistics, reported costs and a person able to question the result.
+
+</div>
 
 🎓 &nbsp; **M.Tech, Industrial Engineering and Management** · IIT Kharagpur · CGPA **8.50/10**
 
