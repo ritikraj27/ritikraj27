@@ -33,9 +33,17 @@
 
 ## 🌍 Summary
 
-I'm **Ritik Raj**, an M.Tech student at **IIT Kharagpur** working where **agentic AI meets operations research**, on better decisions for manufacturing and supply chains. My approach: **language models propose, rigorous tools decide.**
+I'm **Ritik Raj**, an M.Tech student in Industrial Engineering and Management at **IIT Kharagpur**. I work on **agentic AI and operations research**, mostly for decisions in manufacturing and supply chains. I like to let language models propose an answer and then have solvers and simulation check whether it actually works.
 
-I've built AI agents as a Software Engineering Intern on [heynoor.ai](https://heynoor.ai), and my thesis is a retrieval system that **cites its evidence and declines to answer when the evidence is thin**.
+My thesis is a **retrieval-augmented generation system for industrial decision support**. It answers questions from industrial documents, cites its evidence, and refuses when the evidence is thin. On a 176-query test set, that refusal step cut answers to unanswerable questions from **53.5% to 41.7%**, and it still answered 30 of the 32 answerable ones. Next, I plan to build agents that can take a scheduling problem written in plain language, turn it into a mathematical model, solve it and fix their own mistakes.
+
+From May to November 2026 I was a **Software Engineering Intern** at IA India Accelerator, working on [heynoor.ai](https://heynoor.ai), an AI marketing platform for founders. Its agents handle content, SEO, ads and outreach, and a person approves everything before it goes out.
+
+I also like building things on my own. **Nexon** is an offline desktop assistant that takes voice, text and gesture commands and routes them to ten agents. **Fix My Car** uses a fine-tuned Llama model to troubleshoot Indian vehicles across 45 manufacturers. I've also worked on machine failure prediction, fraud detection, sales forecasting and tracking factory workers on video.
+
+Outside research, I represent more than 40 postgraduate students in my department, and I spent a year as Secretary of Technology for my hall, leading a team of 15–20. I scored in the **top 4.1% in GATE 2025**.
+
+If you're working on AI for real operational problems, or you have a research or engineering role where that would help, **let's talk.**
 
 ---
 
