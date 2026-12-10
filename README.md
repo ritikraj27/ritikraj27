@@ -1,14 +1,11 @@
 <div align="center">
 
-<!-- ✅ HEADER — waving, confirmed working -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090c10,40:003566,80:0077b6,100:00b4d8&height=200&section=header&text=RITIK%20RAJ&fontSize=72&fontColor=caf0f8&animation=fadeIn&fontAlignY=45"/>
 
-<!-- ✅ TYPING SVG — plain ASCII ONLY, removed the broken line -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=17&duration=2600&pause=800&color=00B4D8&center=true&vCenter=true&width=900&lines=ML+Engineer+%7C+AI+%26+LLM+Engineer+%7C+Data+Analyst;M.Tech+%7C+Industrial+Engineering+%26+Management+%7C+IIT+Kharagpur;Agentic+AI+%2B+Operations+Research;GATE+2025+--+95.9+Percentile+%7C+Top+4.1%25+Nationally" alt="Typing SVG"/>
 
 <br/><br/>
 
-<!-- ✅ CODING GIF — GitHub CDN, always loads -->
 <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="280"/>
 
 <br/><br/>
@@ -31,7 +28,7 @@
 
 ---
 
-## 🌍 Summary
+## <img src="https://api.iconify.design/octicon/globe-16.svg?color=%232f81f7&height=22" height="22" align="absmiddle" alt=""/>&nbsp; Summary
 
 <div align="justify">
 
@@ -43,49 +40,41 @@ From May to November 2026 I was a **Software Engineering Intern** at IA India Ac
 
 I also like building things on my own. **Nexon** is an offline desktop assistant that takes voice, text and gesture commands and routes them to ten agents. **Fix My Car** uses a fine-tuned Llama model to troubleshoot Indian vehicles across 45 manufacturers. I've also worked on machine failure prediction, fraud detection, sales forecasting and tracking factory workers on video.
 
-Outside research, I represent more than 40 postgraduate students in my department, and I spent a year as Secretary of Technology for my hall, leading a team of 15–20. I scored in the **top 4.1% in GATE 2025**.
-
 If you're working on AI for real operational problems, or you have a research or engineering role where that would help, **let's talk.**
 
 </div>
 
 ---
 
-## ⚡ About Me
+## <img src="https://api.iconify.design/octicon/zap-16.svg?color=%232f81f7&height=22" height="22" align="absmiddle" alt=""/>&nbsp; About Me
 
 <div align="justify">
 
-I started with an ITI welder trade and a diploma in mechanical engineering, took a B.Tech in the same field, and am now doing my M.Tech at **IIT Kharagpur**. That path from the shop floor to AI is why I care about systems that hold up in real industrial settings.
-
-My interest is where **operations research meets agentic AI**: production scheduling, supply chains and other operational decisions. The question driving my work is *what does it take to trust an agent's decision enough to act on it?* I want fair baselines, honest statistics, reported costs and a person able to question the result.
+I started with an ITI welder trade and a diploma in mechanical engineering, took a B.Tech in the same field, and am now doing my M.Tech at **IIT Kharagpur**. That path from the shop floor to AI is why I care about systems that hold up in real industrial settings. The question driving my work is *what does it take to trust an agent's decision enough to act on it?*
 
 </div>
 
-🎓 &nbsp; **M.Tech, Industrial Engineering and Management** · IIT Kharagpur · CGPA **8.50/10**
+<img src="https://api.iconify.design/octicon/mortar-board-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; **M.Tech, Industrial Engineering and Management** · IIT Kharagpur · CGPA **8.50/10**
 
-🥉 &nbsp; **B.Tech, Mechanical Engineering** · Narula Institute of Technology · CGPA **8.57/10** · Bronze Medallist
+<img src="https://api.iconify.design/octicon/verified-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; **B.Tech, Mechanical Engineering** · Narula Institute of Technology · CGPA **8.57/10** · Bronze Medallist
 
-🔧 &nbsp; **Diploma, Mechanical Engineering** · New Government Polytechnic, Patna · 79.64%
+<img src="https://api.iconify.design/octicon/tools-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; **Diploma, Mechanical Engineering** · New Government Polytechnic, Patna · 79.64%
 
-🏆 &nbsp; **GATE 2025** · 95.9 percentile, top **4.1%** nationally
+<img src="https://api.iconify.design/octicon/trophy-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; **GATE 2025** · 95.9 percentile, top **4.1%** nationally
 
-💡 &nbsp; **INSPIRE Award** (twice) · Department of Science and Technology, Government of India
+<img src="https://api.iconify.design/octicon/light-bulb-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; **INSPIRE Award** (twice) · Department of Science and Technology, Government of India
 
-📚 &nbsp; **Working on:** Evidence-Grounded RAG for Industrial Decision Support (M.Tech thesis)
+<img src="https://api.iconify.design/octicon/bookmark-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; **Reading:** LLM agents for scheduling, robust optimization, digital twins, trustworthy retrieval
 
-🧠 &nbsp; **Planned next:** closed-loop agentic AI that formulates, solves, verifies and corrects optimization problems
+<img src="https://api.iconify.design/octicon/comment-discussion-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; **Ask me about:** LLMs · RAG · Optimization · FastAPI · OpenCV · Time Series
 
-📖 &nbsp; **Reading:** LLM agents for scheduling, robust optimization, digital twins, trustworthy retrieval
+<img src="https://api.iconify.design/octicon/star-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; **Outside work:** chess
 
-💬 &nbsp; **Ask me about:** LLMs · RAG · Optimization · FastAPI · OpenCV · Time Series
-
-♟️ &nbsp; **Outside work:** chess
-
-📍 &nbsp; Kharagpur, West Bengal, India
+<img src="https://api.iconify.design/octicon/location-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/> &nbsp; Kharagpur, West Bengal, India
 
 ---
 
-## 💼 Experience
+## <img src="https://api.iconify.design/octicon/briefcase-16.svg?color=%232f81f7&height=22" height="22" align="absmiddle" alt=""/>&nbsp; Experience
 
 ### Software Engineering Intern · IA India Accelerator
 `May – Nov 2026` · [heynoor.ai](https://heynoor.ai)
@@ -96,137 +85,271 @@ My interest is where **operations research meets agentic AI**: production schedu
 
 ---
 
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/octicon/rocket-16.svg?color=%232f81f7&height=22" height="22" align="absmiddle" alt=""/>&nbsp; Projects
 
 <table>
 <tr>
-<td width="50%" valign="top" align="left">
+<td width="50%" valign="top">
 
-### [📚 Evidence-Grounded RAG — M.Tech Thesis](https://github.com/ritikraj27/Evidence-Grounded-RAG-For-Industrial-Decision-support)
-`Aug 2026 – present · BGE-M3 · BM25 · Cross-Encoder Reranking`
+<h3><img src="https://api.iconify.design/octicon/book-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Evidence-Grounded-RAG-For-Industrial-Decision-support">Evidence-Grounded RAG</a></h3>
 
-Question answering over industrial documents that **cites its evidence and declines when the evidence is thin**. Hybrid retrieval, reranking, claim-level confidence and a rule-based refusal gate over 2,383 chunks.
+<code>M.Tech thesis · Aug 2026 – present</code>
 
-![RAG](https://img.shields.io/badge/RAG-0077b6?style=flat-square)
-![BGE-M3](https://img.shields.io/badge/BGE--M3-0077b6?style=flat-square)
-![BM25](https://img.shields.io/badge/BM25-0077b6?style=flat-square)
-![Reranking](https://img.shields.io/badge/Reranking-0077b6?style=flat-square)
+<p>Answers questions over industrial documents, <b>cites its evidence</b> and declines when the evidence is thin.</p>
 
-**🎯 Unanswerable questions answered: 53.5% → 41.7% (p = 0.002)**
+![RAG](https://img.shields.io/badge/RAG-0077b6?style=flat-square) ![BGE-M3](https://img.shields.io/badge/BGE--M3-0077b6?style=flat-square) ![BM25](https://img.shields.io/badge/BM25-0077b6?style=flat-square) ![Reranking](https://img.shields.io/badge/Reranking-0077b6?style=flat-square)
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-%23121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Evidence-Grounded-RAG-For-Industrial-Decision-support)
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>Unanswerable answers: 53.5% → 41.7%</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Evidence-Grounded-RAG-For-Industrial-Decision-support)
 
 </td>
-<td width="50%" valign="top" align="left">
+<td width="50%" valign="top">
 
-### [🖥️ Nexon — Agentic AI Assistant](https://github.com/ritikraj27/nexon)
-`2025–2026 · Python · FastAPI · Ollama · Whisper · MediaPipe`
+<h3><img src="https://api.iconify.design/octicon/device-desktop-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/nexon">Nexon AI Assistant</a></h3>
 
-**Offline desktop AI assistant** routing voice, text and gesture commands to **10 specialized agents** through a parallel executor.
+<code>Personal project · 2025 – 2026</code>
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
-![Ollama](https://img.shields.io/badge/Ollama-333?style=flat-square)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0F9D58?style=flat-square&logo=google&logoColor=white)
+<p>Offline desktop assistant that routes voice, text and gesture commands to <b>ten specialised agents</b>.</p>
 
-**🎯 10 agents · fully offline · working prototype**
+![Python](https://img.shields.io/badge/Python-0077b6?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-0077b6?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-0077b6?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-0077b6?style=flat-square)
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-%23121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/nexon)
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>10 agents · fully offline prototype</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/nexon)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="left">
+<td width="50%" valign="top">
 
-### [🏭 Manufacturing Failure Prediction](https://github.com/ritikraj27/Manufacturing-Failure-Prediction)
-`Jan – Apr 2026 · scikit-learn · SVM · KNN · Bayesian Network`
+<h3><img src="https://api.iconify.design/octicon/alert-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Manufacturing-Failure-Prediction">Machine Failure Prediction</a></h3>
 
-Benchmarked **5 ML classifiers** on 10K sensor records, then used a Bayesian network and lag analysis to look for root causes.
+<code>Project · Jan – Apr 2026</code>
 
-![SVM](https://img.shields.io/badge/SVM-e63946?style=flat-square)
-![KNN](https://img.shields.io/badge/KNN-457b9d?style=flat-square)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+<p>Benchmarks <b>five classifiers</b> on 10K sensor records and uses a Bayesian network to find root causes.</p>
 
-**🎯 SVM 96.2% · KNN 92.4% · safe temperature & RPM zone**
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0077b6?style=flat-square) ![SVM](https://img.shields.io/badge/SVM-0077b6?style=flat-square) ![KNN](https://img.shields.io/badge/KNN-0077b6?style=flat-square) ![Bayesian](https://img.shields.io/badge/Bayesian-0077b6?style=flat-square)
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-%23121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Manufacturing-Failure-Prediction)
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>SVM 96.2% · KNN 92.4%</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Manufacturing-Failure-Prediction)
 
 </td>
-<td width="50%" valign="top" align="left">
+<td width="50%" valign="top">
 
-### [🚗 Fix My Car — Vehicle Troubleshooting](https://github.com/ritikraj27/Fix_my_Car)
-`Dec 2025 · Llama 3.1 8B · MLX · Django Channels`
+<h3><img src="https://api.iconify.design/octicon/gear-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Fix_my_Car">Fix My Car</a></h3>
 
-Diagnosis assistant for Indian vehicles using a **fine-tuned Llama model**, with seven-part answers and a repair cost estimate.
+<code>Winter project · Dec 2025</code>
 
-![Llama](https://img.shields.io/badge/Llama-0077b6?style=flat-square)
-![MLX](https://img.shields.io/badge/MLX-0077b6?style=flat-square)
-![Django](https://img.shields.io/badge/Django-0077b6?style=flat-square)
+<p>Troubleshooting assistant for Indian vehicles using a <b>fine-tuned Llama model</b>, with repair cost estimates.</p>
 
-**🎯 25 fault categories · 45 manufacturers**
+![Llama](https://img.shields.io/badge/Llama-0077b6?style=flat-square) ![MLX](https://img.shields.io/badge/MLX-0077b6?style=flat-square) ![Django](https://img.shields.io/badge/Django-0077b6?style=flat-square) ![Python](https://img.shields.io/badge/Python-0077b6?style=flat-square)
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-%23121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Fix_my_Car)
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>25 fault types · 45 manufacturers</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Fix_my_Car)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="left">
+<td width="50%" valign="top">
 
-### [📈 Time Series Sales Forecasting — ARIMA & LSTM](https://github.com/ritikraj27/Time-Series-Analysis---Sales-Stock-Price-Forecasting)
-`Feb 2026 · Python · ARIMA · LSTM · Pandas`
+<h3><img src="https://api.iconify.design/octicon/graph-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Time-Series-Analysis---Sales-Stock-Price-Forecasting">Sales Forecasting</a></h3>
 
-Compared classical ARIMA and deep learning LSTM models on a **synthetic 60-month sales series**.
+<code>Time series · Feb 2026</code>
 
-![LSTM](https://img.shields.io/badge/LSTM-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![ARIMA](https://img.shields.io/badge/ARIMA-0077b6?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square)
+<p>Compares a classical <b>ARIMA</b> model with an <b>LSTM</b> network on a synthetic 60-month sales series.</p>
 
-**🎯 ARIMA RMSE 23.6 beat LSTM 32.0**
+![ARIMA](https://img.shields.io/badge/ARIMA-0077b6?style=flat-square) ![LSTM](https://img.shields.io/badge/LSTM-0077b6?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-0077b6?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-0077b6?style=flat-square)
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-%23121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Time-Series-Analysis---Sales-Stock-Price-Forecasting)
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>ARIMA RMSE 23.6 beat LSTM 32.0</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Time-Series-Analysis---Sales-Stock-Price-Forecasting)
 
 </td>
-<td width="50%" valign="top" align="left">
+<td width="50%" valign="top">
 
-### [👁️ CV Multi-Worker Productivity Monitor](https://github.com/ritikraj27/CV-Multi-Worker-Productivity-Monitor)
-`2024 · OpenCV · Optical Flow · Python`
+<h3><img src="https://api.iconify.design/octicon/eye-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/CV-Multi-Worker-Productivity-Monitor">Worker Productivity Monitor</a></h3>
 
-Detects and tracks **factory workers** with HOG, IOU, ORB and colour tracking, and labels activity using optical flow.
+<code>Computer vision · 2024</code>
 
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=flat-square&logo=OpenCV&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+<p>Detects and tracks <b>factory workers</b> on video and labels what they are doing using optical flow.</p>
 
-**🎯 ~25 FPS on CPU · 50+ tests**
+![OpenCV](https://img.shields.io/badge/OpenCV-0077b6?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-0077b6?style=flat-square) ![Python](https://img.shields.io/badge/Python-0077b6?style=flat-square) ![Optical Flow](https://img.shields.io/badge/Optical%20Flow-0077b6?style=flat-square)
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-%23121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/CV-Multi-Worker-Productivity-Monitor)
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>About 25 FPS on CPU · 50+ tests</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/CV-Multi-Worker-Productivity-Monitor)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/sync-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Student-Learning-System-Dynamics">Student Learning Dynamics</a></h3>
+
+<code>System modelling · Apr 2026</code>
+
+<p>Simulates how <b>motivation, knowledge and career readiness</b> change over a 30-week semester.</p>
+
+![Stella](https://img.shields.io/badge/Stella-0077b6?style=flat-square) ![System Dynamics](https://img.shields.io/badge/System%20Dynamics-0077b6?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>3 feedback loops · 4 scenarios</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Student-Learning-System-Dynamics)
+
+</td>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/credit-card-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/credit_card_fraud_svm">Credit Card Fraud Detection</a></h3>
+
+<code>ORA Lab · Oct – Nov 2025</code>
+
+<p>Compares a calibrated <b>LinearSVC</b> with <b>XGBoost</b> for spotting fraud in card transaction data.</p>
+
+![XGBoost](https://img.shields.io/badge/XGBoost-0077b6?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0077b6?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>100K transactions · 5 metrics</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/credit_card_fraud_svm)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/people-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Customer-Segmentation-using-Clustering">Customer Segmentation</a></h3>
+
+<code>Unsupervised learning · 2025</code>
+
+<p>Groups customers with <b>K-Means, hierarchical clustering and DBSCAN</b>, then compares the results.</p>
+
+![K-Means](https://img.shields.io/badge/K--Means-0077b6?style=flat-square) ![DBSCAN](https://img.shields.io/badge/DBSCAN-0077b6?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>3 clustering methods compared</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Customer-Segmentation-using-Clustering)
+
+</td>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/package-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; Lean Six Sigma Supply Chain</h3>
+
+<code>Seminar · Aug – Nov 2025</code>
+
+<p>Applies <b>DMAIC</b> across four process areas of e-commerce supply chains to find and cut waste.</p>
+
+![DMAIC](https://img.shields.io/badge/DMAIC-0077b6?style=flat-square) ![5S](https://img.shields.io/badge/5S-0077b6?style=flat-square) ![Kanban](https://img.shields.io/badge/Kanban-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>Projected 20% throughput gain</b>
+
+![Seminar work](https://img.shields.io/badge/Seminar%20work-6e7781?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/unmute-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/audiobook-studio">Audiobook Studio</a></h3>
+
+<code>Personal project · 2025 – 2026</code>
+
+<p>Offline web app that turns a <b>PDF into an audiobook</b> using the Kokoro text-to-speech engine.</p>
+
+![FastAPI](https://img.shields.io/badge/FastAPI-0077b6?style=flat-square) ![Kokoro TTS](https://img.shields.io/badge/Kokoro%20TTS-0077b6?style=flat-square) ![ONNX](https://img.shields.io/badge/ONNX-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>Runs fully offline</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/audiobook-studio)
+
+</td>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/thumbsup-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/gesture-control">Gesture Control</a></h3>
+
+<code>Computer vision · 2024</code>
+
+<p>Recognises <b>hand gestures</b> from a webcam in real time so you can control things without touching them.</p>
+
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0077b6?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-0077b6?style=flat-square) ![Python](https://img.shields.io/badge/Python-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>Real-time, contactless control</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/gesture-control)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/image-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Image-Classification-using-CNN">Fashion Image Classifier</a></h3>
+
+<code>Deep learning · Feb 2026</code>
+
+<p>A <b>convolutional neural network</b> that sorts clothing images from the Fashion-MNIST dataset.</p>
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0077b6?style=flat-square) ![CNN](https://img.shields.io/badge/CNN-0077b6?style=flat-square) ![Fashion-MNIST](https://img.shields.io/badge/Fashion--MNIST-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>Batch norm and dropout</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Image-Classification-using-CNN)
+
+</td>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/mortar-board-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Student-Performance-Prediction-using-ANN">Student Performance Prediction</a></h3>
+
+<code>Deep learning · Feb 2026</code>
+
+<p>Uses a <b>neural network</b> to predict student results, both as a score and as a category.</p>
+
+![ANN](https://img.shields.io/badge/ANN-0077b6?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0077b6?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>Regression and classification</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Student-Performance-Prediction-using-ANN)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/heart-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://github.com/ritikraj27/Logistic-Regression-Project---Heart-Disease-Prediction">Heart Disease Prediction</a></h3>
+
+<code>Machine learning · Jan 2026</code>
+
+<p>Estimates <b>heart disease risk</b> from patient data with logistic regression and feature engineering.</p>
+
+![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-0077b6?style=flat-square) ![ROC-AUC](https://img.shields.io/badge/ROC--AUC-0077b6?style=flat-square) ![EDA](https://img.shields.io/badge/EDA-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>End-to-end classification</b>
+
+[![View Repo](https://img.shields.io/badge/View%20Repo-121011?style=flat-square&logo=github&logoColor=white)](https://github.com/ritikraj27/Logistic-Regression-Project---Heart-Disease-Prediction)
+
+</td>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/octicon/globe-16.svg?color=%232f81f7&height=20" height="20" align="absmiddle" alt=""/>&nbsp; <a href="https://ritik-raj-iitkgp.vercel.app">Portfolio Website</a></h3>
+
+<code>Web · 2026</code>
+
+<p>My <b>research, projects, reading list and CV</b> in one place, with a contact form for getting in touch.</p>
+
+![Next.js](https://img.shields.io/badge/Next.js-0077b6?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-0077b6?style=flat-square) ![React](https://img.shields.io/badge/React-0077b6?style=flat-square)
+
+<img src="https://api.iconify.design/octicon/goal-16.svg?color=%232f81f7&height=16" height="16" align="absmiddle" alt=""/>&nbsp; <b>Live online</b>
+
+[![Visit Site](https://img.shields.io/badge/Visit%20Site-121011?style=flat-square&logo=googlechrome&logoColor=white)](https://ritik-raj-iitkgp.vercel.app)
 
 </td>
 </tr>
 </table>
 
-### More projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Student Learning System Dynamics**](https://github.com/ritikraj27/Student-Learning-System-Dynamics) | Simulation of motivation and learning over a semester | Stella |
-| [**Credit Card Fraud Detection**](https://github.com/ritikraj27/credit_card_fraud_svm) | LinearSVC against XGBoost on 100K transactions | scikit-learn · XGBoost |
-| [**Customer Segmentation**](https://github.com/ritikraj27/Customer-Segmentation-using-Clustering) | Three clustering methods compared | K-Means · DBSCAN |
-| [**Audiobook Studio**](https://github.com/ritikraj27/audiobook-studio) | Offline PDF-to-audiobook app | FastAPI · Kokoro TTS |
-| [**Gesture Control**](https://github.com/ritikraj27/gesture-control) | Real-time hand gesture control | MediaPipe · OpenCV |
-| [**Fashion Image Classification**](https://github.com/ritikraj27/Image-Classification-using-CNN) | CNN on Fashion-MNIST | TensorFlow |
-| [**Student Performance Prediction**](https://github.com/ritikraj27/Student-Performance-Prediction-using-ANN) | Regression and classification with a neural network | ANN |
-| [**Heart Disease Prediction**](https://github.com/ritikraj27/Logistic-Regression-Project---Heart-Disease-Prediction) | Risk classification from patient data | Logistic Regression |
-| **Lean Six Sigma: E-commerce Supply Chains** | DMAIC study across four process areas | DMAIC · 5S · Kanban |
-
 ---
 
-## 🛠️ Tech Stack
+## <img src="https://api.iconify.design/octicon/tools-16.svg?color=%232f81f7&height=22" height="22" align="absmiddle" alt=""/>&nbsp; Tech Stack
 
-<!-- LABELED SKILL BADGES — icon + name, always renders, clean alignment -->
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -274,7 +397,7 @@ Detects and tracks **factory workers** with HOG, IOU, ORB and colour tracking, a
 
 ---
 
-## 🏅 Leadership
+## <img src="https://api.iconify.design/octicon/organization-16.svg?color=%232f81f7&height=22" height="22" align="absmiddle" alt=""/>&nbsp; Leadership
 
 | Role | Organisation | When |
 |---|---|---|
@@ -282,8 +405,10 @@ Detects and tracks **factory workers** with HOG, IOU, ORB and colour tracking, a
 | **Secretary of Technology** (team of 15–20) | Pt. Madan Mohan Malaviya Hall, IIT Kharagpur | Jul 2025 – Jul 2026 |
 | **Volunteer** | Spring Fest, IIT Kharagpur | 2025 |
 
-<br/>  <details>
-<summary><b>📜 Certifications</b></summary>
+<br/>
+
+<details>
+<summary><img src="https://api.iconify.design/octicon/checklist-16.svg?color=%232f81f7&height=18" height="18" align="absmiddle" alt=""/>&nbsp; <b>Certifications</b></summary>
 
 - Semiconductor Supply Chain Design, IIT Kharagpur
 - Industrial Training in AI and ML with Python, InternsElite (2026)
@@ -296,7 +421,7 @@ Detects and tracks **factory workers** with HOG, IOU, ORB and colour tracking, a
 
 ---
 
-## 📊 GitHub Analytics
+## <img src="https://api.iconify.design/octicon/graph-16.svg?color=%232f81f7&height=22" height="22" align="absmiddle" alt=""/>&nbsp; GitHub Analytics
 
 <div align="center">
 
@@ -308,7 +433,7 @@ Detects and tracks **factory workers** with HOG, IOU, ORB and colour tracking, a
 
 ---
 
-## 🌐 Let's Connect
+## <img src="https://api.iconify.design/octicon/link-16.svg?color=%232f81f7&height=22" height="22" align="absmiddle" alt=""/>&nbsp; Let's Connect
 
 <div align="center">
 
@@ -334,5 +459,4 @@ Detects and tracks **factory workers** with HOG, IOU, ORB and colour tracking, a
 
 <br/>
 
-<!-- ✅ FOOTER — waving, confirmed working -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:0077b6,100:090c10&height=130&section=footer&text=Open%20to%20Opportunities%20.%20Lets%20Build%20Something%20Extraordinary&fontSize=15&fontColor=caf0f8&fontAlignY=65"/>
